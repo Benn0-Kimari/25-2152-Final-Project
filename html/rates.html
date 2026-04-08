@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift Taxi | Rates & Zones</title>
+    <style>
+        /* General Styling */
+        body { 
+            font-family: 'Segoe UI', sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #f4f4f4; 
+            color: #333;
+        }
+
+        /* Menu Bar - Matches your other pages */
+        nav { 
+            background: #1a1a1a; 
+            padding: 20px; 
+            text-align: center; 
+        }
+        nav a { 
+            color: #ffc107; 
+            text-decoration: none; 
+            margin: 0 15px; 
+            font-weight: bold; 
+        }
+
+        .container { 
+            max-width: 900px; 
+            margin: 40px auto; 
+            background: white; 
+            padding: 30px; 
+            border-radius: 12px; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+        }
+
+        h1, h2 { color: #111; border-bottom: 2px solid #ffc107; padding-bottom: 10px; }
+
+        /* Requirement 3: Full-length Tables */
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin: 25px 0; 
+            font-size: 16px;
+        }
+        th, td { 
+            border: 1px solid #ddd; 
+            padding: 15px; 
+            text-align: left; 
+        }
+        th { 
+            background-color: #f8f8f8; 
+            color: #333; 
+        }
+        tr:nth-child(even) { background-color: #fafafa; }
+
+        /* Requirement 5: Nested List Styling */
+        .destination-list { 
+            line-height: 1.8; 
+            margin-top: 20px;
+        }
+        
+        footer { 
+            text-align: center; 
+            padding: 20px; 
+            font-size: 12px; 
+            color: #777; 
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="fleet.html">Our Fleet</a>
+        <a href="rates.html">Rates</a>
+        <a href="video.html">Watch Tour</a>
+        <a href="booking.html">Book Now</a>
+    </nav>
+
+    <div class="container">
+        <h1>Service Pricing</h1>
+
+        <h2>City Trip Rates</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Trip Type</th>
+                    <th>Base Fare</th>
+                    <th>Per KM</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Within City Center</td>
+                    <td>$5.00</td>
+                    <td>$2.00</td>
+                </tr>
+                <tr>
+                    <td>Suburban Area</td>
+                    <td>$10.00</td>
+                    <td>$2.50</td>
+                </tr>
+                <tr>
+                    <td>Out of Town</td>
+                    <td>$25.00</td>
+                    <td>$3.50</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Special Surcharges</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Service</th>
+                    <th>Extra Cost</th>
+                    <th>Wait Time (Per Min)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Midnight Ride (12AM-5AM)</td>
+                    <td>+$15.00</td>
+                    <td>$1.00</td>
+                </tr>
+                <tr>
+                    <td>Airport Pickup</td>
+                    <td>+$10.00</td>
+                    <td>Free 15 mins</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Our Main Service Zones</h2>
+        <div class="destination-list">
+            <ul>
+                <li><strong>Nairobi Metro Regions</strong>
+                    <ul>
+                        <li>Jomo Kenyatta International (JKIA)</li>
+                        <li>Wilson Airport Terminal</li>
+                        <li>Central Business District</li>
+                        <li>Westlands Shopping Square</li>
+                        <li>Two Rivers Mall Area</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>&copy; 2026 Swift Taxi Services. All Rights Reserved.</footer>
+
+</body>
+</html>

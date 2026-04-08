@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift Taxi | Home</title>
+    <style>
+        body, html { margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; }
+        
+        /* Requirement 6: Menu Bar - 5 items */
+        nav { background: #1a1a1a; padding: 20px; display: flex; justify-content: center; gap: 30px; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.3); }
+        nav a { color: #ffc107; text-decoration: none; font-weight: bold; text-transform: uppercase; font-size: 14px; transition: 0.3s; }
+        nav a:hover { color: white; }
+
+        /* Requirement 4: Background Styling */
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1556122071-e404be745c9e?q=80&w=1600');
+            height: 70vh; background-size: cover; background-position: center;
+            display: flex; align-items: center; justify-content: center; color: white; text-align: center;
+        }
+        .hero h1 { font-size: 3.5rem; letter-spacing: 3px; margin: 0; }
+
+        /* Requirement 1: At least 2 Columns */
+        .content-section { display: flex; padding: 50px; gap: 30px; max-width: 1200px; margin: auto; }
+        .column { flex: 1; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-top: 4px solid #ffc107; }
+        .column h2 { color: #1a1a1a; }
+
+        /* Requirement 11: Footer */
+        footer { background: #1a1a1a; color: #888; text-align: center; padding: 30px; font-size: 13px; border-top: 2px solid #333; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="fleet.html">Our Fleet</a>
+        <a href="rates.html">Rates</a>
+        <a href="video.html">Watch Tour</a>
+        <a href="booking.html">Book Now</a>
+    </nav>
+
+    <div class="hero">
+        <h1>Swift Taxi Services 2026</h1>
+    </div>
+
+    <div class="content-section">
+        <div class="column">
+            <h2>Reliable Transport</h2>
+            <p>We offer the best city-wide coverage for all your travel needs. Our drivers are vetted professionals committed to your safety.</p>
+        </div>
+        <div class="column">
+            <h2>24/7 Support</h2>
+            <p>Our dispatch team is always available to assist your journey. No matter the time or weather, a ride is just a click away.</p>
+        </div>
+    </div>
+
+    <footer>&copy; 2026 Swift Taxi Co. | Licensed Transport Provider | Nairobi, Kenya</footer>
+</body>
+</html>
